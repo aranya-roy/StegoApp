@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.stegoapp-debug-34:/layout_activity_login.xml.flat",
+        "source": "com.example.stegoapp-main-36:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.stegoapp-debug-34:/layout_fragment_user_info.xml.flat",
+        "source": "com.example.stegoapp-main-36:/layout/fragment_user_info.xml"
+    },
+    {
+        "merged": "com.example.stegoapp-debug-34:/layout_fragment_embedding.xml.flat",
+        "source": "com.example.stegoapp-main-36:/layout/fragment_embedding.xml"
+    },
+    {
+        "merged": "com.example.stegoapp-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.example.stegoapp-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.stegoapp-debug-34:/layout_activity_signup.xml.flat",
+        "source": "com.example.stegoapp-main-36:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.example.stegoapp-debug-34:/layout_fragment_extraction.xml.flat",
+        "source": "com.example.stegoapp-main-36:/layout/fragment_extraction.xml"
+    }
+]
